@@ -20,5 +20,4 @@ Tasks Performed
 6. Applied Standardization using StandardScaler.
 7. Detected and removed potential outliers using boxplots and the IQR method.
 
-Conclusion
 This project helped me understand data cleaning and preprocessing techniques and how to prepare datasets for machine learning applications.
