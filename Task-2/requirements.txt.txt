@@ -1,6 +1,7 @@
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Plotly
 
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
