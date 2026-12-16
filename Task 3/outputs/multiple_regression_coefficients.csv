@@ -1,0 +1,14 @@
+Feature,Coefficient
+num__area,235.9688045413955
+num__bedrooms,76778.7016343777
+num__bathrooms,1094444.7861005967
+num__stories,407476.5949849107
+num__parking,224841.91327662632
+cat__mainroad_yes,367919.9476795732
+cat__guestroom_yes,231610.0371756501
+cat__basement_yes,390251.176181093
+cat__hotwaterheating_yes,684649.885338791
+cat__airconditioning_yes,791426.7358431871
+cat__prefarea_yes,629890.5653133618
+cat__furnishingstatus_semi-furnished,-126881.8175851084
+cat__furnishingstatus_unfurnished,-413645.0622282221
